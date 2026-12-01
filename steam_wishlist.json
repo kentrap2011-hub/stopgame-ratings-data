@@ -2,7 +2,7 @@
   "steamid64": "76561198086342255",
   "profile": "https://steamcommunity.com/id/KentRAP/",
   "wishlist_api": "https://api.steampowered.com/IWishlistService/GetWishlist/v1/?steamid=76561198086342255",
-  "count": 101,
+  "count": 93,
   "games": [
     {
       "appid": "9480",
@@ -96,13 +96,6 @@
       "store_url": "https://store.steampowered.com/app/217980/"
     },
     {
-      "appid": "242700",
-      "title": "Injustice: Gods Among Us Ultimate Edition",
-      "priority": 0,
-      "date_added": 1787501293,
-      "store_url": "https://store.steampowered.com/app/242700/"
-    },
-    {
       "appid": "268910",
       "title": "Cuphead",
       "priority": 0,
@@ -138,13 +131,6 @@
       "store_url": "https://store.steampowered.com/app/379430/"
     },
     {
-      "appid": "387290",
-      "title": "Ori and the Blind Forest: Definitive Edition",
-      "priority": 0,
-      "date_added": 1787255725,
-      "store_url": "https://store.steampowered.com/app/387290/"
-    },
-    {
       "appid": "414340",
       "title": "Hellblade: Senua's Sacrifice",
       "priority": 0,
@@ -171,13 +157,6 @@
       "priority": 0,
       "date_added": 1792509708,
       "store_url": "https://store.steampowered.com/app/473690/"
-    },
-    {
-      "appid": "523660",
-      "title": "HYPERCHARGE: Unboxed",
-      "priority": 0,
-      "date_added": 1786386887,
-      "store_url": "https://store.steampowered.com/app/523660/"
     },
     {
       "appid": "578330",
@@ -243,13 +222,6 @@
       "store_url": "https://store.steampowered.com/app/1174180/"
     },
     {
-      "appid": "1222140",
-      "title": "Detroit: Become Human",
-      "priority": 0,
-      "date_added": 1783860552,
-      "store_url": "https://store.steampowered.com/app/1222140/"
-    },
-    {
       "appid": "1225570",
       "title": "Unravel Two",
       "priority": 0,
@@ -269,13 +241,6 @@
       "priority": 0,
       "date_added": 1783462820,
       "store_url": "https://store.steampowered.com/app/1245620/"
-    },
-    {
-      "appid": "1249040",
-      "title": "American Arcadia",
-      "priority": 0,
-      "date_added": 1788165758,
-      "store_url": "https://store.steampowered.com/app/1249040/"
     },
     {
       "appid": "1361510",
@@ -311,13 +276,6 @@
       "priority": 0,
       "date_added": 1785780205,
       "store_url": "https://store.steampowered.com/app/1406810/"
-    },
-    {
-      "appid": "1466060",
-      "title": "Tainted Grail: The Fall of Avalon",
-      "priority": 0,
-      "date_added": 1784574071,
-      "store_url": "https://store.steampowered.com/app/1466060/"
     },
     {
       "appid": "1545560",
@@ -551,13 +509,6 @@
       "store_url": "https://store.steampowered.com/app/2988580/"
     },
     {
-      "appid": "3031890",
-      "title": "Acts of Blood",
-      "priority": 0,
-      "date_added": 1789824418,
-      "store_url": "https://store.steampowered.com/app/3031890/"
-    },
-    {
       "appid": "3159330",
       "title": "Assassin’s Creed Shadows",
       "priority": 0,
@@ -626,13 +577,6 @@
       "priority": 0,
       "date_added": 1793623263,
       "store_url": "https://store.steampowered.com/app/1731290/"
-    },
-    {
-      "appid": "1971870",
-      "title": "Mortal Kombat 1",
-      "priority": 0,
-      "date_added": 1793736983,
-      "store_url": "https://store.steampowered.com/app/1971870/"
     },
     {
       "appid": "1809540",
@@ -712,5 +656,5 @@
       "store_url": "https://store.steampowered.com/app/1384160/"
     }
   ],
-  "updated_at": "2026-11-29T10:00:59.591Z"
+  "updated_at": "2026-12-01T19:00:10.151Z"
 }
