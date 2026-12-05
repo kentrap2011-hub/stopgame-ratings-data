@@ -1,7 +1,12 @@
 {
   "user": "kentrap2011",
-  "count": 123,
+  "count": 124,
   "games": [
+    {
+      "title": "Monument Valley",
+      "url": "https://stopgame.ru/game/monument_valley",
+      "rating": 3
+    },
     {
       "title": "The Great Escape",
       "url": "https://stopgame.ru/game/great_escape_the",
@@ -618,5 +623,5 @@
       "rating": 4
     }
   ],
-  "updated_at": "2026-10-30T10:30:41.763Z"
+  "updated_at": "2026-12-05T17:30:18.204Z"
 }
