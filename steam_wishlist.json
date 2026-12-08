@@ -2,7 +2,7 @@
   "steamid64": "76561198086342255",
   "profile": "https://steamcommunity.com/id/KentRAP/",
   "wishlist_api": "https://api.steampowered.com/IWishlistService/GetWishlist/v1/?steamid=76561198086342255",
-  "count": 93,
+  "count": 94,
   "games": [
     {
       "appid": "9480",
@@ -654,7 +654,14 @@
       "priority": 0,
       "date_added": 1795544368,
       "store_url": "https://store.steampowered.com/app/1384160/"
+    },
+    {
+      "appid": "2162020",
+      "title": "Strayed Lights",
+      "priority": 0,
+      "date_added": 1796756148,
+      "store_url": "https://store.steampowered.com/app/2162020/"
     }
   ],
-  "updated_at": "2026-12-01T19:00:10.151Z"
+  "updated_at": "2026-12-08T19:00:32.704Z"
 }
