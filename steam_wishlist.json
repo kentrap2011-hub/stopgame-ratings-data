@@ -2,7 +2,7 @@
   "steamid64": "76561198086342255",
   "profile": "https://steamcommunity.com/id/KentRAP/",
   "wishlist_api": "https://api.steampowered.com/IWishlistService/GetWishlist/v1/?steamid=76561198086342255",
-  "count": 94,
+  "count": 95,
   "games": [
     {
       "appid": "9480",
@@ -661,7 +661,14 @@
       "priority": 0,
       "date_added": 1796756148,
       "store_url": "https://store.steampowered.com/app/2162020/"
+    },
+    {
+      "appid": "67370",
+      "title": "The Darkness II",
+      "priority": 0,
+      "date_added": 1796921325,
+      "store_url": "https://store.steampowered.com/app/67370/"
     }
   ],
-  "updated_at": "2026-12-08T19:00:32.704Z"
+  "updated_at": "2026-12-10T17:00:24.366Z"
 }
