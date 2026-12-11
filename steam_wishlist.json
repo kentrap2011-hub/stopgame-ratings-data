@@ -2,7 +2,7 @@
   "steamid64": "76561198086342255",
   "profile": "https://steamcommunity.com/id/KentRAP/",
   "wishlist_api": "https://api.steampowered.com/IWishlistService/GetWishlist/v1/?steamid=76561198086342255",
-  "count": 95,
+  "count": 96,
   "games": [
     {
       "appid": "9480",
@@ -668,7 +668,14 @@
       "priority": 0,
       "date_added": 1796921325,
       "store_url": "https://store.steampowered.com/app/67370/"
+    },
+    {
+      "appid": "1273560",
+      "title": "DeathSprint 66",
+      "priority": 0,
+      "date_added": 1796994543,
+      "store_url": "https://store.steampowered.com/app/1273560/"
     }
   ],
-  "updated_at": "2026-12-10T17:00:24.366Z"
+  "updated_at": "2026-12-11T13:15:23.929Z"
 }
