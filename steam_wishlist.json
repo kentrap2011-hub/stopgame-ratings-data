@@ -2,7 +2,7 @@
   "steamid64": "76561198086342255",
   "profile": "https://steamcommunity.com/id/KentRAP/",
   "wishlist_api": "https://api.steampowered.com/IWishlistService/GetWishlist/v1/?steamid=76561198086342255",
-  "count": 96,
+  "count": 97,
   "games": [
     {
       "appid": "9480",
@@ -675,7 +675,14 @@
       "priority": 0,
       "date_added": 1796994543,
       "store_url": "https://store.steampowered.com/app/1273560/"
+    },
+    {
+      "appid": "1030300",
+      "title": "Hollow Knight: Silksong",
+      "priority": 0,
+      "date_added": 1797092902,
+      "store_url": "https://store.steampowered.com/app/1030300/"
     }
   ],
-  "updated_at": "2026-12-11T13:15:23.929Z"
+  "updated_at": "2026-12-12T16:30:23.770Z"
 }
