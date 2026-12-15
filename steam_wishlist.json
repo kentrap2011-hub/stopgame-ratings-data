@@ -2,7 +2,7 @@
   "steamid64": "76561198086342255",
   "profile": "https://steamcommunity.com/id/KentRAP/",
   "wishlist_api": "https://api.steampowered.com/IWishlistService/GetWishlist/v1/?steamid=76561198086342255",
-  "count": 98,
+  "count": 93,
   "games": [
     {
       "appid": "9480",
@@ -54,13 +54,6 @@
       "store_url": "https://store.steampowered.com/app/4078430/"
     },
     {
-      "appid": "15100",
-      "title": "Assassin's Creed™: Director's Cut Edition",
-      "priority": 0,
-      "date_added": 1783925814,
-      "store_url": "https://store.steampowered.com/app/15100/"
-    },
-    {
       "appid": "17410",
       "title": "Mirror's Edge™",
       "priority": 0,
@@ -80,13 +73,6 @@
       "priority": 0,
       "date_added": 1794723493,
       "store_url": "https://store.steampowered.com/app/782330/"
-    },
-    {
-      "appid": "204450",
-      "title": "Call of Juarez: Gunslinger",
-      "priority": 0,
-      "date_added": 1787289031,
-      "store_url": "https://store.steampowered.com/app/204450/"
     },
     {
       "appid": "217980",
@@ -208,13 +194,6 @@
       "store_url": "https://store.steampowered.com/app/1089980/"
     },
     {
-      "appid": "1137300",
-      "title": "Sherlock Holmes Chapter One",
-      "priority": 0,
-      "date_added": 1788165612,
-      "store_url": "https://store.steampowered.com/app/1137300/"
-    },
-    {
       "appid": "1174180",
       "title": "Red Dead Redemption 2",
       "priority": 0,
@@ -311,13 +290,6 @@
       "priority": 0,
       "date_added": 1787463742,
       "store_url": "https://store.steampowered.com/app/1659420/"
-    },
-    {
-      "appid": "1681430",
-      "title": "RoboCop: Rogue City",
-      "priority": 0,
-      "date_added": 1789241036,
-      "store_url": "https://store.steampowered.com/app/1681430/"
     },
     {
       "appid": "1790600",
@@ -682,14 +654,7 @@
       "priority": 0,
       "date_added": 1797092902,
       "store_url": "https://store.steampowered.com/app/1030300/"
-    },
-    {
-      "appid": "8870",
-      "title": "BioShock Infinite: Legacy Edition",
-      "priority": 0,
-      "date_added": 1797255497,
-      "store_url": "https://store.steampowered.com/app/8870/"
     }
   ],
-  "updated_at": "2026-12-14T13:45:56.912Z"
+  "updated_at": "2026-12-15T14:37:17.730Z"
 }
