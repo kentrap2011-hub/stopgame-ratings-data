@@ -2,7 +2,7 @@
   "steamid64": "76561198086342255",
   "profile": "https://steamcommunity.com/id/KentRAP/",
   "wishlist_api": "https://api.steampowered.com/IWishlistService/GetWishlist/v1/?steamid=76561198086342255",
-  "count": 94,
+  "count": 95,
   "games": [
     {
       "appid": "9480",
@@ -661,7 +661,14 @@
       "priority": 0,
       "date_added": 1797444363,
       "store_url": "https://store.steampowered.com/app/316790/"
+    },
+    {
+      "appid": "2483190",
+      "title": "Forza Horizon 6",
+      "priority": 0,
+      "date_added": 1797632211,
+      "store_url": "https://store.steampowered.com/app/2483190/"
     }
   ],
-  "updated_at": "2026-12-16T18:15:56.897Z"
+  "updated_at": "2026-12-18T22:30:56.761Z"
 }
