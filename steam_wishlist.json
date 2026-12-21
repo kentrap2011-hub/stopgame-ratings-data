@@ -2,7 +2,7 @@
   "steamid64": "76561198086342255",
   "profile": "https://steamcommunity.com/id/KentRAP/",
   "wishlist_api": "https://api.steampowered.com/IWishlistService/GetWishlist/v1/?steamid=76561198086342255",
-  "count": 95,
+  "count": 96,
   "games": [
     {
       "appid": "9480",
@@ -668,7 +668,14 @@
       "priority": 0,
       "date_added": 1797632211,
       "store_url": "https://store.steampowered.com/app/2483190/"
+    },
+    {
+      "appid": "1069740",
+      "title": "Seen",
+      "priority": 0,
+      "date_added": 1797851341,
+      "store_url": "https://store.steampowered.com/app/1069740/"
     }
   ],
-  "updated_at": "2026-12-18T22:30:56.761Z"
+  "updated_at": "2026-12-21T11:15:21.788Z"
 }
