@@ -2,7 +2,7 @@
   "steamid64": "76561198086342255",
   "profile": "https://steamcommunity.com/id/KentRAP/",
   "wishlist_api": "https://api.steampowered.com/IWishlistService/GetWishlist/v1/?steamid=76561198086342255",
-  "count": 98,
+  "count": 99,
   "games": [
     {
       "appid": "9480",
@@ -689,7 +689,14 @@
       "priority": 0,
       "date_added": 1797963083,
       "store_url": "https://store.steampowered.com/app/850190/"
+    },
+    {
+      "appid": "214490",
+      "title": "Alien: Isolation",
+      "priority": 0,
+      "date_added": 1798575480,
+      "store_url": "https://store.steampowered.com/app/214490/"
     }
   ],
-  "updated_at": "2026-12-22T18:15:21.793Z"
+  "updated_at": "2026-12-29T20:30:05.059Z"
 }
